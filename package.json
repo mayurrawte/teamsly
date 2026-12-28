@@ -71,7 +71,7 @@
     "postcss": "8.5.32",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.10",
+    "vitest": "^5.1.2",
     "wait-on": "^9.5.1"
   },
   "overrides": {
